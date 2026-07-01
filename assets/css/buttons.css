@@ -1,0 +1,15 @@
+/* assets/css/buttons.css */
+.stButton > button {
+    background-color: #7C4DFF !important;
+    color: white !important;
+    border-radius: 8px !important;
+    border: none !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton > button:hover {
+    background-color: #FF4FA3 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 79, 163, 0.3);
+}

@@ -1,0 +1,7 @@
+/* assets/css/detective.css */
+.clue-callout {
+    border-left: 5px solid #FF4FA3;
+    padding: 10px;
+    background: #FFF0F7;
+    font-family: 'JetBrains Mono', monospace;
+}
